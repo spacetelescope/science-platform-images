@@ -77,7 +77,6 @@ RUN /opt/common-scripts/apt-install \
         locales \
         less \
         ssh \
-        groff \
         htop \
         sysstat \
         net-tools \
@@ -87,6 +86,9 @@ RUN /opt/common-scripts/apt-install \
         libxdamage1 \
         libgtk-3-0t64 \
         libatk1.0-0t64
+
+RUN /opt/common-scripts/apt-install --no-recommends \
+        groff
 
 # S/W Development Tools
 RUN /opt/common-scripts/apt-install \
