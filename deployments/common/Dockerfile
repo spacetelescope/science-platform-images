@@ -87,7 +87,7 @@ RUN /opt/common-scripts/apt-install \
         libgtk-3-0t64 \
         libatk1.0-0t64
 
-RUN /opt/common-scripts/apt-install --no-recommends \
+RUN /opt/common-scripts/apt-install --no-install-recommends \
         groff
 
 # S/W Development Tools
