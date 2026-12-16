@@ -10,7 +10,7 @@ numpy
 black
 jupyterhub
 nbgitpuller
-playwright
+#playwright
 flask
 psycopg2-binary
 requests
